@@ -27,6 +27,8 @@ message text.
 
 ## For agents
 
-`.claude/skills/strata/SKILL.md` is the condensed StrataDB playbook, loaded
-automatically by Claude Code. Regenerate it any time with
-`strata agents skill --write` (or `stratadb.agents_skill()` from Python).
+The condensed StrataDB playbook is installed for every major coding agent —
+Claude Code (`.claude/skills/strata/SKILL.md`), Cursor
+(`.cursor/rules/strata.mdc`), and Codex (a marked section in `AGENTS.md`).
+Regenerate after upgrading the binary with `strata agents skill --write
+--for all` (or `stratadb.agents_skill()` from Python).
