@@ -1,0 +1,16 @@
+[project]
+name = "strata-app-template"
+version = "0.1.0"
+description = "A FastAPI app with StrataDB as its memory — the starter shape for Python apps on Strata."
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "stratadb>=1.0.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
